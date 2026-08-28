@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "ciphersuite-mcp": {
+      "command": "node",
+      "args": [
+        "--experimental-strip-types",
+        "${workspaceFolder}/05-mcps-do-zero-z/src/index.ts"
+      ]
+    },
+    "customers-mcp": {
+      "command": "node",
+      "args": [
+        "--experimental-strip-types",
+        "${workspaceFolder}/06-your-legacy-api-as-mcp/customers-mcp-z/src/index.ts"
+      ]
+    }
+  }
+}

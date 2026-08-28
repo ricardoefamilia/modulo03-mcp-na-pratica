@@ -1,0 +1,6 @@
+Top 5 most sold products:
+1. beans - 4 units
+2. shampoo - 1 unit
+3. soap - 1 unit
+4. toothpaste - 1 unit
+5. rice - 1 unit

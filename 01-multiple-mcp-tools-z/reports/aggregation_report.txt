@@ -1,0 +1,16 @@
+Data Aggregation Report
+=======================
+
+Category: Personal Care
+- shampoo: 1 item, Total: $10.99, Average: $10.99
+- soap: 1 item, Total: $5.49, Average: $5.49
+- toothpaste: 1 item, Total: $3.99, Average: $3.99
+
+Category: Food
+- rice: 1 item, Total: $22.90, Average: $22.90
+- beans: 4 items, Total: $27.96, Average: $6.99
+
+Summary:
+- Total items: 8
+- Total revenue: $71.33
+- Categories: 2 (Personal Care: 3 items, Food: 5 items)

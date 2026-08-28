@@ -1,0 +1,18 @@
+Calculate Total Revenue Report
+================================
+
+Sales Data Summary
+------------------
+Total number of records: 8
+
+Products and Prices:
+- Shampoo: $10.99
+- Soap: $5.49
+- Toothpaste: $3.99
+- Rice: $22.90
+- Beans: $6.99 (x4)
+
+Calculation:
+10.99 + 5.49 + 3.99 + 22.90 + 6.99 + 6.99 + 6.99 + 6.99 = $71.33
+
+Total Revenue: $71.33

@@ -1,0 +1,6 @@
+Ranking of products by total sales:
+1. beans: 27.96
+2. rice: 22.90
+3. shampoo: 10.99
+4. soap: 5.49
+5. toothpaste: 3.99
